@@ -1,5 +1,6 @@
 <?php get_header(); ?>
 
+<div class="container">
 <main>
 
     <h1>Blog</h1>
@@ -16,6 +17,9 @@
                     <a href="<?php the_permalink(); ?>">
                         <?php the_title(); ?>
                     </a>
+                    <p class="post-meta">
+                        Published on <?php the_time('F j, Y'); ?>
+                    </p>
                 </h2>
 
                 <div>
@@ -36,5 +40,11 @@
 
 
 </main>
+
+<?php get_sidebar(); ?>
+</div>
+
+
+
 
 <?php get_footer(); ?>
